@@ -27,7 +27,7 @@ You can add files and folders to any of the above locations, and they will appea
 
 ## Sources for adding books
 
-There are many sites around the Internet that hold many ספרי קודש but do not allow them to be used only for personal use, and do not allow these books to be added to Orayta's regular database. Although in most cases there is no problem downloading pages and files from these sites and add them independently to the database of Orayta.
+There are many sites around the Internet that hold many ספרי קודש but only allow them to be used for personal use, and do not allow these books to be added to Orayta's regular database. Although in most cases there is no problem downloading pages and files from these sites and adding them independently to the database of Orayta.
 
 ## Setup files
 
